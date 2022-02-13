@@ -1,4 +1,4 @@
-+ INSTRUCTIONS to use [blender2chataigne.py](.../master/blender_files/blender_scripts) script to export 2D/3D BEZIER\
++ INSTRUCTIONS to use [blender2chataigne.py](.../tree/master/blender_files/blender_scripts) script to export 2D/3D BEZIER\
   and POLY selected curves usable next in Chataigne(file > import) as Mapping(s) in a new sequence:\
   -- Launch blender in commandline/terminal, draw and choose a curve, launch the script in scripting panel\
   -- then, in commandline/terminal:\
